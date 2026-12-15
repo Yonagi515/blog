@@ -165,7 +165,7 @@ pwa:
 paginate: 10
 
 # The base URL of your site
-baseurl: "/my-blog"
+baseurl: "/blog"
 
 # ------------ The following options are not recommended to be modified ------------------
 
